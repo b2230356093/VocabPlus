@@ -43,3 +43,19 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# API Keys and Secrets
+api_key.txt
+*.env
+
+# Keystores
+*.jks
+*.key
+key.properties
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/

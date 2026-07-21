@@ -1,7 +1,7 @@
 name: vocab
 description: "A new Flutter project."
 
-version: 1.0.0+4
+version: 1.0.1+10
 
 environment:
   sdk: ">=3.0.0 <4.0.0"
@@ -26,6 +26,7 @@ flutter:
   uses-material-design: true
   assets:
     - assets/kelimeler.json
+    - assets/sentences.json
 
 flutter_launcher_icons:
   android: true
